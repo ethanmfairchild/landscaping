@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spring Creek Landscaping &amp; Lighting</title>
+  <meta name="description" content="Spring Creek Landscaping &amp; Lighting — thoughtful landscape design, lawn care, and illuminated outdoor living in the valley." />
+  <meta name="author" content="Ethan Fairchild" />
+  <meta name="theme-color" content="#3E5C35" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&amp;family=DM+Sans:opsz,wght@9..40,400..700&amp;display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="manifest" href="site.webmanifest" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <div id="headerWrapper">
+    <header>
+      <a href="index.html" class="logo-link" aria-label="Spring Creek Landscaping and Lighting home">
+        <img
+          src="images/springcreek-logo.png"
+          srcset="images/springcreek-logo.png 1x, images/springcreek-logo@2x.png 2x, images/springcreek-logo@3x.png 3x"
+          width="427"
+          height="122"
+          alt="Spring Creek Landscaping and Lighting logo"
+        />
+      </a>
+      <a id="phoneNumber" href="tel:+14065557890">Call the crew &bull; (406) 555-7890</a>
+      <button id="theButton" type="button" aria-label="Toggle navigation menu"></button>
+    </header>
+  </div>
+
+  <!-- NAVIGATION -->
+  <div id="navWrapper">
+    <nav aria-label="Primary">
+      <ul id="theNav">
+        <li class="active"><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="#services">Services</a></li>
+
+        <li class="parent">
+          <a href="#work" aria-haspopup="true" aria-expanded="false">Our Work</a>
+          <ul>
+            <li><a href="#work">Recent Yards</a></li>
+            <li><a href="#work">Before &amp; After</a></li>
+            <li><a href="#work">Design Plans</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div id="mainWrapper">
+    <main>
+
+      <section class="intro">
+        <p class="eyebrow">Rooted in care &bull; Based in the valley</p>
+        <h1>Spring Creek Landscaping &amp; Lighting</h1>
+        <p class="lede">Thoughtful outdoor spaces &mdash; designed, planted, and lit like they're our own.</p>
+      </section>
+
+      <!-- HERO SLIDER -->
+      <div class="swiper hero-slider" aria-label="Featured projects">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <img src="images/deck.jpeg" alt="Perennial garden in full bloom" />
+            <div class="slide-text">
+              <p class="tag">Design &amp; Install</p>
+              <h2>Gardens that feel like they've always been there.</h2>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <img src="images/cement2.jpeg" alt="Soft green lawn and stone path" />
+            <div class="slide-text">
+              <p class="tag">Lawn &amp; Turf</p>
+              <h2>Healthy lawns, hand-tended every week.</h2>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <img src="images/bridge.jpeg" alt="Established backyard retreat at dusk" />
+            <div class="slide-text">
+              <p class="tag">Outdoor Living</p>
+              <h2>Backyards built for slow mornings and lit-up evenings.</h2>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="swiper-pagination"></div>
+      </div>
+
+      <!-- SERVICES -->
+      <section id="services" class="section-head">
+        <p class="eyebrow">What we do</p>
+        <h2>Our Services</h2>
+        <p class="section-lede">From weekly upkeep to ground-up design and evening lighting, we shape outdoor spaces that grow beautifully with the seasons.</p>
+      </section>
+
+      <div class="chaliceParent">
+
+        <!-- Card 1 – SVG bottom edge -->
+        <section class="svc-card edge-svg edge-wave">
+          <img src="images/maintenance.jpg" alt="Crew mowing a lawn" />
+          <div class="svc-body">
+            <p>Lawn &amp; Yard Care</p>
+            <span class="service-sub">Weekly mowing, edging, and tidy finishes.</span>
+          </div>
+          <svg class="edge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <path d="M0,50 C150,0 300,100 450,40 C600,-20 750,90 900,40 C1050,0 1150,60 1200,30 L1200,80 L0,80 Z" fill="currentColor"/>
+          </svg>
+        </section>
+
+        <!-- Card 2 – SVG bottom edge -->
+        <section class="svc-card edge-svg edge-mountains">
+          <img src="images/green.jpg" alt="Landscape design sketch overlaid on a garden" />
+          <div class="svc-body">
+            <p>Landscape Design</p>
+            <span class="service-sub">Custom plans drawn for your site and style.</span>
+          </div>
+          <svg class="edge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <path d="M0,60 L120,20 L240,50 L360,10 L480,45 L600,15 L720,50 L840,20 L960,48 L1080,18 L1200,45 L1200,80 L0,80 Z" fill="currentColor"/>
+          </svg>
+        </section>
+
+        <!-- Card 3 – PNG bottom edge -->
+        <section class="svc-card edge-png edge-torn">
+          <img src="images/garden.jpg" alt="Native perennial garden bed" />
+          <div class="svc-body">
+            <p>Garden Installation</p>
+            <span class="service-sub">Native perennials, beds, and soft borders.</span>
+          </div>
+        </section>
+
+        <!-- Card 4 – PNG bottom edge -->
+        <section class="svc-card edge-png edge-scallop">
+          <img src="images/seasonal.jpg" alt="Landscape path with path lighting" />
+          <div class="svc-body">
+            <p>Outdoor Lighting</p>
+            <span class="service-sub">Path lights, uplights, and patio glow.</span>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- TESTIMONIALS -->
+      <section id="work" class="section-head testimony-head">
+        <p class="eyebrow">Kind words</p>
+        <h2>From Our Neighbors</h2>
+      </section>
+
+      <div class="testimonyParent">
+
+        <section>
+          <img src="images/profile1.jpg" alt="Portrait of Sarah M." />
+          <h3>Sarah M.</h3>
+          <p>
+            &ldquo;The Spring Creek team took our tired front yard and turned it into
+            something calm and alive. They showed up when they said they would and
+            left the place spotless.&rdquo;
+          </p>
+          <span class="testimony-meta">Bozeman, MT &bull; Full redesign</span>
+        </section>
+
+        <section>
+          <img src="images/profile2.avif" alt="Portrait of Daniel R." />
+          <h3>Daniel R.</h3>
+          <p>
+            &ldquo;We wanted a backyard that felt like a retreat, not a project.
+            They listened, planted thoughtfully, and the path lighting changed
+            how we use the space at night.&rdquo;
+          </p>
+          <span class="testimony-meta">Belgrade, MT &bull; Lighting &amp; install</span>
+        </section>
+
+      </div>
+
+      <!-- CTA -->
+      <section id="contact" class="cta">
+        <p class="eyebrow">Let's plant something</p>
+        <h2>Ready for a yard that feels like home?</h2>
+        <p class="cta-body">Walkthroughs are free, honest, and on your schedule. We'll sketch out what's possible &mdash; no pressure, no follow-ups.</p>
+        <a class="cta-btn" href="tel:+14065557890">Book a walkthrough</a>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- FOOTER -->
+  <footer id="footerWrapper">
+    <div class="footer-inner">
+      <p class="footer-mark">Spring Creek <em>Landscaping &amp; Lighting</em></p>
+      <p>&copy; <span id="year">2026</span> &bull; Ethan Fairchild</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="js/scripts.js"></script>
+
+</body>
+</html>

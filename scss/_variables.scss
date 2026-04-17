@@ -1,0 +1,36 @@
+/* =============================================================
+   Spring Creek Landscaping & Lighting — Design Tokens
+   Palette: cream, moss, creek, sand. Light + outdoorsy.
+   ============================================================= */
+
+/* ----- Colors ----- */
+$cream:          #FBF7EE;
+$cream-deep:     #EFE7D2;
+$moss:           #507441;   // primary — AA on cream (5.02:1)
+$moss-deep:      #2F4A28;   // hover / deep accents (9.2:1 AAA)
+$sage:           #A8C09A;   // soft secondary
+$creek:          #557682;   // water blue-gray
+$sand:           #B8854F;   // warm accent (AA on cream)
+$ink:            #20301F;   // primary text
+$ink-soft:       #4A5A45;   // secondary text (AA on cream)
+$line:           #D8D0BA;   // hairlines
+
+$pColor:         $moss;     // legacy var
+
+/* ----- Typography ----- */
+$serif:          'Fraunces', 'Playfair Display', Georgia, 'Times New Roman', serif;
+$sans:           'DM Sans', 'Nunito Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+$defaultFont:    $sans;
+$medWeight:      500;
+
+/* ----- Layout ----- */
+$gutter:         1.25rem;
+$maxWidth:       80rem;
+$radius-sm:      6px;
+$radius-md:      14px;
+$radius-lg:      22px;
+
+/* ----- Shadows ----- */
+$shadow-sm:      0 2px 6px rgba(32, 48, 31, 0.08);
+$shadow-md:      0 10px 26px rgba(32, 48, 31, 0.12);

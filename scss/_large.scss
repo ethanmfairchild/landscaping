@@ -1,0 +1,76 @@
+/* =============================================================
+   Spring Creek Landscaping & Lighting — Large (960px +)
+   The @media wrapper lives in styles.scss.
+   ============================================================= */
+
+body { font-size: 17px; }
+
+header { padding: 1.5rem $gutter; }
+header img { max-width: 320px; }
+
+/* LARGE – modified (smaller) anchors */
+#navWrapper { padding: 0.6rem 0 1.25rem; }
+
+#theNav li a {
+  padding: 0.45rem 1rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.05em;
+}
+
+.intro { padding: 3.5rem 0 1rem; }
+.intro h1 { font-size: 2.75rem; }
+.intro .lede { font-size: 1.15rem; }
+
+.section-head h2 { font-size: 2rem; }
+
+/* Hero */
+.hero-slider .swiper-slide img { height: 560px; }
+.hero-slider .slide-text {
+  bottom: 2.5rem;
+  padding: 1.75rem 2.5rem;
+  max-width: 46rem;
+}
+.hero-slider .slide-text h2 { font-size: 2.1rem; }
+.hero-slider .slide-text .tag { font-size: 0.72rem; }
+
+/* Service cards – 4 across */
+.chaliceParent {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.75rem;
+  padding: 1rem 0 3rem;
+}
+
+.svc-card > img { height: 200px; }
+.svc-card .svc-body { padding: 1.25rem 1.25rem 2rem; }
+.svc-card .svc-body p { font-size: 1.2rem; }
+.svc-card .service-sub { font-size: 0.92rem; }
+
+/* Testimonials */
+.testimonyParent {
+  gap: 2rem;
+  padding: 3rem 2.5rem 3.5rem;
+}
+
+.testimonyParent section {
+  grid-template-columns: 150px 1fr;
+  column-gap: 1.75rem;
+  padding: 2rem;
+}
+
+.testimonyParent section img {
+  width: 140px;
+  height: 155px;
+}
+
+.testimonyParent section p { font-size: 1.02rem; }
+
+/* CTA */
+.cta {
+  padding: 4.5rem 3rem;
+  margin: 3rem 0 4rem;
+}
+.cta h2 { font-size: 2.25rem; }
+.cta .cta-body { font-size: 1.05rem; }
+
+.footer-inner { padding: 2.5rem $gutter; }
+.footer-inner .footer-mark { font-size: 1.65rem; }
